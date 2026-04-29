@@ -1,0 +1,50 @@
+{
+  "feature_cols": [
+    "species_id",
+    "size_enc",
+    "energy_enc",
+    "age_months",
+    "weight_kg",
+    "meal_frequency",
+    "daily_calories_target",
+    "vaccinated",
+    "sterilized",
+    "has_medications",
+    "cond_none",
+    "cond_diabetes",
+    "cond_obesity",
+    "cond_respiratory",
+    "cond_arthritis",
+    "cond_skin_allergy",
+    "cond_dental",
+    "cond_kidney",
+    "cond_epilepsy",
+    "cond_heart",
+    "friendly_dogs",
+    "friendly_cats",
+    "friendly_children"
+  ],
+  "categories": [
+    "FOOD_DRY",
+    "FOOD_WET",
+    "FOOD_PRESCRIPTION",
+    "SUPPLEMENT",
+    "MEDICATION",
+    "HYGIENE",
+    "ACCESSORY"
+  ],
+  "size_order": {
+    "SMALL": 0,
+    "MEDIUM": 1,
+    "LARGE": 2,
+    "EXTRA_LARGE": 3
+  },
+  "energy_order": {
+    "LOW": 0,
+    "MEDIUM": 1,
+    "HIGH": 2,
+    "VERY_HIGH": 3
+  },
+  "model_type": "Ensemble: MultiOutputClassifier(RF + ExtraTrees + CatBoost)",
+  "training_samples": 400
+}
